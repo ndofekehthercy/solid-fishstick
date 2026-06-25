@@ -1,0 +1,25 @@
+
+Step 1: Download the Dataset
+We need the IBM Telco Customer Churn dataset. Instead of making you create a Kaggle account to download it, I have a direct link to the raw, public CSV file.
+
+Click this link to open the raw dataset in your browser: IBM Telco Customer Churn CSV(https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv
+
+You will see a giant wall of text separated by commas.
+
+Right-click anywhere on that page and select Save as... (or press Ctrl + S).
+
+Step 2: Save it to Your Project Folder
+When the "Save As" window opens, navigate to the folder we created: C:\Users\FH Comp\churn_prescriptive_analytics
+
+Save the file with this exact name so it matches our code:
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+Ensure the "Save as type" is set to All Files or CSV, not a text document.
+
+Once you have that file saved inside your VS Code project folder, let me know, and we will move to the next step: verifying the data inside the code!
+
+
+python -m venv venv
+.\venv\Scripts\activate
+pip install -r requirements.txt
+python models.py
